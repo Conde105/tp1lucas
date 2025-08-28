@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "68af98fff61f23595cd7287d"
+  },
+  "nombre": "el patron del mal",
+  "genero": "accion",
+  "año": 1996
+},
+{
+  "_id": {
+    "$oid": "68afa2b0f61f23595cd7287f"
+  },
+  "nombre": "Breaking Bad",
+  "genero": "Drama",
+  "año": 2008
+},
+{
+  "_id": {
+    "$oid": "68afa2e1f61f23595cd72881"
+  },
+  "nombre": "Friends",
+  "genero": "comedia",
+  "año": 1994
+},
+{
+  "_id": {
+    "$oid": "68afa379f61f23595cd72884"
+  },
+  "nombre": "Black Mirror",
+  "genero": "ciencia ficcion",
+  "año": 2011
+}]
